@@ -1,4 +1,4 @@
-﻿// Assignment 4 - C# (Functions, Enum and Struct)
+﻿// Assignment 5 - C# (Functions, Enum and Struct)
 // Functions questions:        F1 ... F8
 // Enum and Struct questions:  E1 ... E7
 // Run the program, then type the task code you want to run (0 to exit).
